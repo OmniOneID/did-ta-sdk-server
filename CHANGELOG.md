@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased] (v3.0.0)
+## [Released] (v3.0.0)
 
 ### 🚀 New Features
 - TA SDK Server
@@ -41,4 +41,4 @@
         - `IssuerApiClient`: Issuer server HTTP communication interface
 
 ### 🔧 Changes
-- Uses did-common-sdk-server 3.0.0
+- Uses did-common-sdk-server 3.0.0 and did-crypto-sdk-server 3.0.0
